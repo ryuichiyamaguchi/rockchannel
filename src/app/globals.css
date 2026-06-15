@@ -1,26 +1,51 @@
 @import "tailwindcss";
 
+/* Brand palette: light, friendly. Accent = fresh green, sub = warm orange.
+   No dark mode (brightness is fixed). */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fbfaf7; /* off-white base */
+  --foreground: #1f2937; /* slate text */
+  --brand: #16a34a; /* fresh green */
+  --brand-light: #22c55e;
+  --accent: #f59e0b; /* warm orange */
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-brand: var(--brand);
+  --color-brand-light: var(--brand-light);
+  --color-accent: var(--accent);
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP",
+    "Yu Gothic", Meiryo, sans-serif;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Japanese headings: avoid awkward single-char line breaks. Wrap meaningful
+   units in <span class="nb"> to keep them together; keep-all prevents orphans. */
+h1,
+h2,
+h3 {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  line-break: strict;
+}
+
+.nb {
+  display: inline-block;
+}
+
+/* Leaflet popups: tidy rounded corners to match the brand. */
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+}
+.leaflet-container a {
+  color: var(--brand);
 }
