@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# sena (internal orchestration notes — keep local, do not publish)
+.sena/

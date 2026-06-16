@@ -103,7 +103,7 @@ export default function MapView({ markers, selectedSlug, single = false, classNa
                 <br />
                 <span style={{ color: "#666" }}>{m.address ?? "住所情報なし"}</span>
                 <br />
-                <a href={`/gym-map/gyms/${m.slug}/`} style={{ color: "#16a34a", fontWeight: 600 }}>
+                <a href={`/gyms/${m.slug}/`} style={{ color: "#16a34a", fontWeight: 600 }}>
                   詳細を見る →
                 </a>
               </div>
