@@ -1,0 +1,41 @@
+{
+  "stats": {
+    "ogp_found": 1,
+    "twitter_found": 0,
+    "hero_found": 0,
+    "no_image": 0,
+    "fetch_failed": 6
+  },
+  "no_image_gyms": [
+    {
+      "name": "クライミングウォール やみぞ",
+      "website": "https://www.yamizo.com/climbing.html",
+      "reason": "fetch_failed"
+    },
+    {
+      "name": "OVERGROUND",
+      "website": "https://overground-climbing.com/",
+      "reason": "fetch_failed"
+    },
+    {
+      "name": "THE UNION PARK / ザ ユニオン パーク",
+      "website": "https://theunionpark.jp",
+      "reason": "fetch_failed"
+    },
+    {
+      "name": "（株）クライミングジャパン",
+      "website": "http://www.climbingjapan.com/",
+      "reason": "fetch_failed"
+    },
+    {
+      "name": "2172 bouldering park",
+      "website": "https://2172.jp",
+      "reason": "fetch_failed"
+    },
+    {
+      "name": "クライミングストリートB★SPOT",
+      "website": "https://bspot.jp/",
+      "reason": "fetch_failed"
+    }
+  ]
+}

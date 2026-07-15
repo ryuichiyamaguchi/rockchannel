@@ -1,0 +1,49 @@
+{
+  "removed_existing": [
+    {
+      "name": "スポーツクラブ メガロス草加",
+      "reason": "not_climbing (web verify)"
+    },
+    {
+      "name": "スポーツクラブテンフォーティー 埼玉草加店",
+      "reason": "not_climbing (web verify)"
+    },
+    {
+      "name": "コナミスポーツクラブ 市川",
+      "reason": "not_climbing (web verify)"
+    },
+    {
+      "name": "スポーツクラブ＆サウナスパ ルネサンス 浦安24",
+      "reason": "not_climbing (web verify)"
+    },
+    {
+      "name": "EVERFiT24 船橋習志野店",
+      "reason": "manual removal (fitness gym)"
+    },
+    {
+      "name": "CACスポーツクラブ （株）千葉アスレティックセンター",
+      "reason": "not_climbing (web verify)"
+    },
+    {
+      "name": "スポーツクラブNAS西日暮里",
+      "reason": "not_climbing (web verify)"
+    }
+  ],
+  "skipped_new_duplicates": [
+    {
+      "name": "クライミングジム＆ショップ PUMP1 川口店",
+      "reason": "proximity dup: クライミングジムPUMP1Kawaguchi (sim=0.60)"
+    },
+    {
+      "name": "フリークライミング＆ボルダリングジム サムズアップ",
+      "reason": "proximity dup: クライミングジムサムズアップ (sim=0.74)"
+    },
+    {
+      "name": "ボルダリングジム ズットン 浅間町店",
+      "reason": "proximity dup: Dボルダリングプラス浅間町 (sim=0.62)"
+    }
+  ],
+  "final_count": 521,
+  "from_existing": 217,
+  "from_csv_new": 304
+}

@@ -1,0 +1,58 @@
+{
+  "13-2172-bouldering-park": {
+    "status": "issue",
+    "tags": [
+      "閉業"
+    ]
+  },
+  "13-a-climbing": {
+    "status": "issue",
+    "tags": [
+      "非クライミング施設"
+    ],
+    "note": "シューズメーカー"
+  },
+  "13-b-pump-tokyo-秋葉原": {
+    "status": "ok"
+  },
+  "13-b-pump-荻窪店": {
+    "status": "ok"
+  },
+  "13-bears-rock": {
+    "status": "issue",
+    "tags": [
+      "リンク切れ"
+    ],
+    "note": "ウェブサイトとインスタグラムが違う"
+  },
+  "13-boulcom": {
+    "status": "issue",
+    "tags": [
+      "リンク切れ"
+    ],
+    "note": "ウェブサイトとインスタグラムが違う"
+  },
+  "13-boulder-park-base-camp-東村山": {
+    "status": "ok"
+  },
+  "13-bouldering-gym-laughボルダリングジム-ラフ": {
+    "status": "issue",
+    "tags": [
+      "閉業"
+    ]
+  },
+  "13-bouldering-space-bleauブロー": {
+    "status": "issue",
+    "tags": [
+      "リンク切れ"
+    ],
+    "note": "ウェブサイトとインスタグラムが違う"
+  },
+  "13-climbing-gym-boulders": {
+    "status": "issue",
+    "tags": [
+      "リンク切れ"
+    ],
+    "note": "ウェブサイトとインスタグラムが違う"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "stats": {
+    "photos_added": 1219,
+    "gyms_with_photos": 249,
+    "gyms_no_photos": 9
+  },
+  "no_photo_gyms": [
+    {
+      "name": "OVERGROUND",
+      "place_id": "ChIJG2O9I5AsH2ARASZ7rgkxcDo",
+      "index": 80
+    },
+    {
+      "name": "（株）クライミングジャパン",
+      "place_id": "ChIJ3UgPxUqbImARAeTQeTYIJhI",
+      "index": 134
+    },
+    {
+      "name": "キッズスタイルクライミング",
+      "place_id": "ChIJ316Yb6fnGGARbaN05GcyH34",
+      "index": 179
+    },
+    {
+      "name": "クライミングローズ 世田谷",
+      "place_id": "ChIJM-3nKwv1GGARSgYbeKJe1iI",
+      "index": 202
+    },
+    {
+      "name": "公益社団法人 日本山岳・スポーツクライミング協会",
+      "place_id": "ChIJXxFEfa-MGGARn1eQkt2w-fQ",
+      "index": 230
+    },
+    {
+      "name": "（有）日本スポーツクライミング研究所",
+      "place_id": "ChIJ2dBDStiKGGARV4a5Oi7KvJo",
+      "index": 233
+    },
+    {
+      "name": "クライミングジム",
+      "place_id": "ChIJbbpC5AlfGGARC0VKlqNrE9I",
+      "index": 256
+    },
+    {
+      "name": "湘南クライミングスクール＆ＭＧ",
+      "place_id": "ChIJ9TAGx30BGWARnz6W1CdadDg",
+      "index": 284
+    },
+    {
+      "name": "クライミングストリートB★SPOT",
+      "place_id": "ChIJwcuG4GXfGmAR6UDaLMqhSew",
+      "index": 347
+    }
+  ]
+}

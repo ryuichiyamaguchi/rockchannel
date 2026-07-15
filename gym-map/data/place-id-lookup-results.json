@@ -1,0 +1,864 @@
+{
+  "found": [
+    {
+      "gym_name": "ECHOES climbing",
+      "place_id": "ChIJ87i6FZmfGGARGy7XqtExRxE",
+      "matched_name": "エコーズクライミング",
+      "maps_uri": "https://maps.google.com/?cid=1245018598575386139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 39
+    },
+    {
+      "gym_name": "ROCK TIME CLIMBING GYM",
+      "place_id": "ChIJLfFfYkAqImAR0ARL6Q5PCWQ",
+      "matched_name": "ロックタイム",
+      "maps_uri": "https://maps.google.com/?cid=7208379604045333712&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 40
+    },
+    {
+      "gym_name": "ao_roc.climbing",
+      "place_id": "ChIJSSU2tw5VImARvH1s57TWc3A",
+      "matched_name": "ao_roc.climbing [アオロク]",
+      "maps_uri": "https://maps.google.com/?cid=8103056227034758588&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 41
+    },
+    {
+      "gym_name": "クライミングジム ゼロ水戸店",
+      "place_id": "ChIJJ2DmqMIjImARyvVzMicryqs",
+      "matched_name": "クライミングジム ゼロ 水戸店",
+      "maps_uri": "https://maps.google.com/?cid=12378753973131408842&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 43
+    },
+    {
+      "gym_name": "ピナクルロックジム つくば店",
+      "place_id": "ChIJZcD-_OxyImARknbCl_eXpv4",
+      "matched_name": "ボルダリングジム フライハイト(インドアクライミング施設)",
+      "maps_uri": "https://maps.google.com/?cid=18349520821426484882&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 44
+    },
+    {
+      "gym_name": "ピナクルロックジム日立店",
+      "place_id": "ChIJq6qmPVd_IWARXnM9LBQDbMI",
+      "matched_name": "ピナクルロックジム 日立店",
+      "maps_uri": "https://maps.google.com/?cid=14009575926019224414&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 45
+    },
+    {
+      "gym_name": "ボルダリングジム VORTEX",
+      "place_id": "ChIJywygFtceImARaa4guFoy_Z0",
+      "matched_name": "ボルダリングジム ボルテックス",
+      "maps_uri": "https://maps.google.com/?cid=11384310798280076905&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 46
+    },
+    {
+      "gym_name": "ボルダリングジム モンキーマジックつくばQ’t",
+      "place_id": "ChIJ66r5tGIMImARcbBVrqv7HGI",
+      "matched_name": "モンキーマジックつくばＱ’ｔ",
+      "maps_uri": "https://maps.google.com/?cid=7069802229847666801&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 47
+    },
+    {
+      "gym_name": "ロッキーボルダリングジム つくば阿見店",
+      "place_id": "ChIJtxoq5nByImARcxAhjFCrWkI",
+      "matched_name": "Rockyボルダリングジム つくば阿見店",
+      "maps_uri": "https://maps.google.com/?cid=4781322316843913331&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 48
+    },
+    {
+      "gym_name": "BERRY WALLクライミングジム",
+      "place_id": "ChIJXf95d_ZXH2AR3wV2fIfr-Yg",
+      "matched_name": "BERRYWALL クライミングジム(真岡駅前)",
+      "maps_uri": "https://maps.google.com/?cid=9870179025500374495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 49
+    },
+    {
+      "gym_name": "FLASH",
+      "place_id": "ChIJkeUH_KlnH2ARVEDal3vXOFs",
+      "matched_name": "クライミングジムFLASH",
+      "maps_uri": "https://maps.google.com/?cid=6573240581975851092&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 50
+    },
+    {
+      "gym_name": "クライミングジム PROB",
+      "place_id": "ChIJDwfJGzM6H2ARREIalyw-uY0",
+      "matched_name": "クライミングジム プロブ",
+      "maps_uri": "https://maps.google.com/?cid=10212261991273873988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 51
+    },
+    {
+      "gym_name": "クライミングジム ゼロ 宇都宮店",
+      "place_id": "ChIJ19ypsMpgH2ARM7bWEK4apTg",
+      "matched_name": "クライミングジム ゼロ宇都宮店",
+      "maps_uri": "https://maps.google.com/?cid=4081697972190361139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 52
+    },
+    {
+      "gym_name": "クライミングジム ロッキン",
+      "place_id": "ChIJtRxd9RNvH2ARzsYqUlSBNSc",
+      "matched_name": "クライミングジム ROCKY'N",
+      "maps_uri": "https://maps.google.com/?cid=2825306540400625358&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 53
+    },
+    {
+      "gym_name": "ゼロ 宇都宮下栗店",
+      "place_id": "ChIJB-kFKsZdH2AR5ozmPs2Di48",
+      "matched_name": "クライミングジム ゼロ 宇都宮下栗店",
+      "maps_uri": "https://maps.google.com/?cid=10343505886733307110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 54
+    },
+    {
+      "gym_name": "ティーロックス ボルダリングジム",
+      "place_id": "ChIJ1cV8IDJ5H2ARnlJU7C4U8b4",
+      "matched_name": "ティーロックス",
+      "maps_uri": "https://maps.google.com/?cid=13758800528359576222&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 55
+    },
+    {
+      "gym_name": "マウンテンクリフ クライミングパーク＆ショップ",
+      "place_id": "ChIJmYojB0siH2ARvm32UQxNzmY",
+      "matched_name": "マウンテンクリフ",
+      "maps_uri": "https://maps.google.com/?cid=7407943152381095358&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 56
+    },
+    {
+      "gym_name": "ロッククラフト小山店",
+      "place_id": "ChIJfZmX1b1PH2ARXxbLmpV3MVw",
+      "matched_name": "プロスト －クライミング クラブー",
+      "maps_uri": "https://maps.google.com/?cid=6643222409779025503&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 57
+    },
+    {
+      "gym_name": "壬生町町民総合運動場 体育館内ボルダリングウォール",
+      "place_id": "ChIJB5s2hvhDH2ARhUa6_T4BS7M",
+      "matched_name": "壬生町町民総合運動場体育館ボルダリングルーム",
+      "maps_uri": "https://maps.google.com/?cid=12919421326098843269&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 58
+    },
+    {
+      "gym_name": "Blue Bird BOULDERING GYM",
+      "place_id": "ChIJu8X6zsjfHmAR0S_Bt-V4V3c",
+      "matched_name": "ブルーバード ボルダリングジム",
+      "maps_uri": "https://maps.google.com/?cid=8599474941512986577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 59
+    },
+    {
+      "gym_name": "COZY",
+      "place_id": "ChIJBf4JiOPjHmAR6gMmuNsf18I",
+      "matched_name": "クライミングジム cozy",
+      "maps_uri": "https://maps.google.com/?cid=14039725391898608618&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 60
+    },
+    {
+      "gym_name": "Climbing Gym RANBO",
+      "place_id": "ChIJ8e6hjV3mHmARbfXTdpZBErM",
+      "matched_name": "クライミングジムランボ",
+      "maps_uri": "https://maps.google.com/?cid=12903447996864394605&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 61
+    },
+    {
+      "gym_name": "クライミングジム オズ",
+      "place_id": "ChIJ2XcLi-ggH2ARXiraM7RsAiI",
+      "matched_name": "クライミングジムＯＺ",
+      "maps_uri": "https://maps.google.com/?cid=2450640668462819934&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 62
+    },
+    {
+      "gym_name": "クライミングジム ゼロ 伊勢崎店",
+      "place_id": "ChIJVXYEr-zoHmARGCJwACofGVE",
+      "matched_name": "クライミングジム ゼロ 伊勢崎店",
+      "maps_uri": "https://maps.google.com/?cid=5843736256746365464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 63
+    },
+    {
+      "gym_name": "クライミングジムCAFE",
+      "place_id": "ChIJ7RLfcfDuHmARQhh-MMMTArk",
+      "matched_name": "クライミングジムcafe",
+      "maps_uri": "https://maps.google.com/?cid=13331239576023210050&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 64
+    },
+    {
+      "gym_name": "クライミングジムグーフィー",
+      "place_id": "ChIJAQCUCIyNHmARIyZCAOzEgRU",
+      "matched_name": "クライミングジムGooFee",
+      "maps_uri": "https://maps.google.com/?cid=1549736264687822371&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 65
+    },
+    {
+      "gym_name": "クライミングジム・ウォールストリート",
+      "place_id": "ChIJK8nGIdaMHmARr4OkiKQx920",
+      "matched_name": "クライミングジム・ウォールストリート",
+      "maps_uri": "https://maps.google.com/?cid=7923856652118557615&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 66
+    },
+    {
+      "gym_name": "ホワイトロック",
+      "place_id": "ChIJMyo1HeiSHmARrPf2GRoCXGQ",
+      "matched_name": "クライミングジム・ホワイトロック",
+      "maps_uri": "https://maps.google.com/?cid=7231657412778194860&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 67
+    },
+    {
+      "gym_name": "Be born Climbing gym / ビボーン クライミングジム",
+      "place_id": "ChIJHyFWAYyWGGARkNMFLwcu1Dk",
+      "matched_name": "ビーボーンクライミングジム",
+      "maps_uri": "https://maps.google.com/?cid=4167006163613111184&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 68
+    },
+    {
+      "gym_name": "Boulder Park Base Camp 飯能",
+      "place_id": "ChIJqVni3DInGWARbpMfJVJpHh8",
+      "matched_name": "Boulder Park Base Camp 飯能",
+      "maps_uri": "https://maps.google.com/?cid=2242345466008146798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 69
+    },
+    {
+      "gym_name": "Craze 越谷店",
+      "place_id": "ChIJD4UYzjC_GGARIvk_tl50Hf8",
+      "matched_name": "craze climbing gym 越谷店",
+      "maps_uri": "https://maps.google.com/?cid=18382977204129626402&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 73
+    },
+    {
+      "gym_name": "Lutra Lutra climb park",
+      "place_id": "ChIJoRMdQcLbHmARytj7FihDiVw",
+      "matched_name": "Lutra Lutra climb Park (ルトラ ルトラ クライミングパーク)",
+      "maps_uri": "https://maps.google.com/?cid=6667934562762086602&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 76
+    },
+    {
+      "gym_name": "Monolithe / モノリス",
+      "place_id": "ChIJ2T-eIJDQGGARsmlh5aWwDQI",
+      "matched_name": "モノリス ボルダリングジム 川越店",
+      "maps_uri": "https://maps.google.com/?cid=147968589337553330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 77
+    },
+    {
+      "gym_name": "NOBOROCK 大宮",
+      "place_id": "ChIJW5ndz0HBGGARL1PbInbIjkk",
+      "matched_name": "NOBOROCK 大宮",
+      "maps_uri": "https://maps.google.com/?cid=5300394221178147631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 78
+    },
+    {
+      "gym_name": "OVERGROUND",
+      "place_id": "ChIJG2O9I5AsH2ARASZ7rgkxcDo",
+      "matched_name": "BOULDERING GYM OVERGROUND​",
+      "maps_uri": "https://maps.google.com/?cid=4210919569243186689&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 80
+    },
+    {
+      "gym_name": "ROCK CUBE CLIMBING GYM",
+      "place_id": "ChIJKVr2soyWGGARpb0-SAdh2HE",
+      "matched_name": "ロックキューブ クライミングジム",
+      "maps_uri": "https://maps.google.com/?cid=8203413405160095141&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 81
+    },
+    {
+      "gym_name": "THREE PEAKS",
+      "place_id": "ChIJuyLYIIDBHmARM2dCB0nZtUk",
+      "matched_name": "climbing gym THREE PEAKS",
+      "maps_uri": "https://maps.google.com/?cid=5311390243231000371&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 83
+    },
+    {
+      "gym_name": "ウォルラス",
+      "place_id": "ChIJAQDwjUfKGGARiuYaHlwb7PA",
+      "matched_name": "クライミングジム ウォルラス",
+      "maps_uri": "https://maps.google.com/?cid=17360280746062440074&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 86
+    },
+    {
+      "gym_name": "クライミングジム CoCoRock",
+      "place_id": "ChIJ0X6isq7pGGARBvQztZvEhDM",
+      "matched_name": "クライミングジムCoCoRock",
+      "maps_uri": "https://maps.google.com/?cid=3712308165899187206&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 88
+    },
+    {
+      "gym_name": "クライミングジム ヴァート",
+      "place_id": "ChIJS30uSx8oH2AR0N-1o_fzP04",
+      "matched_name": "climbing gym VERT",
+      "maps_uri": "https://maps.google.com/?cid=5638493503420227536&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 92
+    },
+    {
+      "gym_name": "深谷クライミングヴィレッジ",
+      "place_id": "ChIJmeSIfpXZHmAR4QhBZmQYn1M",
+      "matched_name": "深谷クライミングヴィレッジ",
+      "maps_uri": "https://maps.google.com/?cid=6025561645936347361&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 103
+    },
+    {
+      "gym_name": "D.Bouldering Tsudanuma",
+      "place_id": "ChIJy_frkJqBImARipe3flQZBN8",
+      "matched_name": "Dボルダリングプラス津田沼",
+      "maps_uri": "https://maps.google.com/?cid=16069997221058680714&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 107
+    },
+    {
+      "gym_name": "D.Bouldering+ Funabashi",
+      "place_id": "ChIJOxaZssKBGGARHhrnPqWGObM",
+      "matched_name": "Dボルダリングプラス船橋",
+      "maps_uri": "https://maps.google.com/?cid=12914501450744666654&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 108
+    },
+    {
+      "gym_name": "D.Bouldering+ Soga",
+      "place_id": "ChIJAW09NB6bImARu1bEAkRnUh4",
+      "matched_name": "Dボルダリングプラス 蘇我",
+      "maps_uri": "https://maps.google.com/?cid=2184922311029970619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 109
+    },
+    {
+      "gym_name": "D.Bouldering+ Yachiyo",
+      "place_id": "ChIJi3aB51CBImARtI1Gmna0CmU",
+      "matched_name": "Dボルダリングプラス八千代",
+      "maps_uri": "https://maps.google.com/?cid=7280830169085283764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 110
+    },
+    {
+      "gym_name": "D.Bouldering+Lead KaihinMakuhari",
+      "place_id": "ChIJAX3uUmuDImAR25vfRDIdhT8",
+      "matched_name": "Dボルダリングプラスリード 海浜幕張",
+      "maps_uri": "https://maps.google.com/?cid=4577096698033052635&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 111
+    },
+    {
+      "gym_name": "LOTUS CLIMBING GYM / ロータス クライミングジム",
+      "place_id": "ChIJ5VL3TKSEImARQx2gZ1Plv2o",
+      "matched_name": "LOTUS CLIMBING GYM ロータスクライミングジム",
+      "maps_uri": "https://maps.google.com/?cid=7692118834955689283&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 117
+    },
+    {
+      "gym_name": "greener",
+      "place_id": "ChIJFXh4iDKHGGARm5_O_OkXf0A",
+      "matched_name": "妙典キッズダンスとヨガスタジオ greener（グリーナー）",
+      "maps_uri": "https://maps.google.com/?cid=4647459634205859739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 122
+    },
+    {
+      "gym_name": "クライミングジム ビーンズ",
+      "place_id": "ChIJ2aCi-tGeImARMwnuIWG1ukA",
+      "matched_name": "株式会社ｋプラス ボルダリングジム ＢＥＡＮＳ",
+      "maps_uri": "https://maps.google.com/?cid=4664239792881273139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 126
+    },
+    {
+      "gym_name": "バランススポーツジム ambox",
+      "place_id": "ChIJQculET-5ImARkwNokreZiII",
+      "matched_name": "スポーツクラブAruku 茂原店",
+      "maps_uri": "https://maps.google.com/?cid=9405936835477635987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 129
+    },
+    {
+      "gym_name": "ボルダリングスタジオ PEKI PEKI 幕張新都心",
+      "place_id": "ChIJNREpmeWBImAR_C_L-xoSrzE",
+      "matched_name": "PEKIPEKI 幕張新都心店",
+      "maps_uri": "https://maps.google.com/?cid=3580100135885680636&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 132
+    },
+    {
+      "gym_name": "BEAR’S ROCK",
+      "place_id": "ChIJU549eHCPGGAR6_szLj5aQbk",
+      "matched_name": "ベアーズロック",
+      "maps_uri": "https://maps.google.com/?cid=13349049993612491755&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 139
+    },
+    {
+      "gym_name": "BOULCOM",
+      "place_id": "ChIJ9V2bSsSMGGARWx3iOBXTJHQ",
+      "matched_name": "BOULCOM 新宿店",
+      "maps_uri": "https://maps.google.com/?cid=8369046095663340891&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 140
+    },
+    {
+      "gym_name": "Boulder Park Base Camp 東村山",
+      "place_id": "ChIJl-oTAZrnGGARNfo8scQ-1hE",
+      "matched_name": "Boulder Park Base Camp 東村山",
+      "maps_uri": "https://maps.google.com/?cid=1285283758168930869&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 141
+    },
+    {
+      "gym_name": "Bouldering Gym LAUGH（ボルダリングジム ラフ）",
+      "place_id": "ChIJawTA8rTyGGARLwGAKPjLLik",
+      "matched_name": "東京新宿区のボルダリングジム LAUGH（ラフ）",
+      "maps_uri": "https://maps.google.com/?cid=2967533471175541039&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 142
+    },
+    {
+      "gym_name": "Bouldering space BLEAU（ブロー）",
+      "place_id": "ChIJEc6jDGTyGGARv1Kg8HDVDHk",
+      "matched_name": "ボルダリングスペース ブロー",
+      "maps_uri": "https://maps.google.com/?cid=8722581259359900351&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 143
+    },
+    {
+      "gym_name": "CLIMBING GYM BOULDERS",
+      "place_id": "ChIJ6yLYmjSQGGAR6-RFuZl_t1c",
+      "matched_name": "ボルダーズ クライミングジム",
+      "maps_uri": "https://maps.google.com/?cid=6320660900252869867&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 144
+    },
+    {
+      "gym_name": "ClimbingGymGIRI.GIRI［西東京］",
+      "place_id": "ChIJhWk9DVPvGGARCprGtdg7AHc",
+      "matched_name": "クライミングジム ギリギリ",
+      "maps_uri": "https://maps.google.com/?cid=8574919492462090762&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 145
+    },
+    {
+      "gym_name": "D.Bouldering Hachioji（ディーボルダリング八王子）",
+      "place_id": "ChIJ3byxi9gdGWARcfWci2D4A70",
+      "matched_name": "D.bouldering hachioji （旧店舗）",
+      "maps_uri": "https://maps.google.com/?cid=13620002791641380209&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 146
+    },
+    {
+      "gym_name": "D.Bouldering+ Shin-koiwa",
+      "place_id": "ChIJladdw2WHGGAR4nnBvE-U864",
+      "matched_name": "ディーボルダリングプラス 新小岩",
+      "maps_uri": "https://maps.google.com/?cid=12606582852130273762&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 147
+    },
+    {
+      "gym_name": "Ever Free Climbing Gym （ｴﾊﾞｰﾌﾘｰｸﾗｲﾐﾝｸﾞｼﾞﾑ）",
+      "place_id": "ChIJtU2HPzONGGARZwh_oEtbwWI",
+      "matched_name": "エバーフリークライミングジム",
+      "maps_uri": "https://maps.google.com/?cid=7116069266595448935&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 152
+    },
+    {
+      "gym_name": "NOBOROCK 池袋店",
+      "place_id": "ChIJVVW5RFiNGGARbCZD7m9Iw4s",
+      "matched_name": "NOBOROCK 池袋店",
+      "maps_uri": "https://maps.google.com/?cid=10070972837306508908&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 156
+    },
+    {
+      "gym_name": "NOBOROCK 渋谷店",
+      "place_id": "ChIJW4POQFqLGGARSiuiBUzKBkc",
+      "matched_name": "NOBOROCK 渋谷店",
+      "maps_uri": "https://maps.google.com/?cid=5118000454413986634&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 157
+    },
+    {
+      "gym_name": "NOBOROCK 町田",
+      "place_id": "ChIJDY3TX7L-GGARGVNqATLv5Q8",
+      "matched_name": "NOBOROCK 町田店",
+      "maps_uri": "https://maps.google.com/?cid=1145584678286807833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 158
+    },
+    {
+      "gym_name": "PIGLET CLIMBING GYM",
+      "place_id": "ChIJ1UYG6OuKGGARZwQfw-_P6Kg",
+      "matched_name": "ピグレット クライミング ジム",
+      "maps_uri": "https://maps.google.com/?cid=12171206621646488679&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 159
+    },
+    {
+      "gym_name": "The Factry",
+      "place_id": "ChIJZRPDidOSGGAR0IN4-ALayX8",
+      "matched_name": "the FACTORY",
+      "maps_uri": "https://maps.google.com/?cid=9208130619429127120&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 167
+    },
+    {
+      "gym_name": "UNDER GROUND",
+      "place_id": "ChIJ-1dx8vSSGGARxtdAT0-Ji88",
+      "matched_name": "ボルダリングジム アンダーグランド",
+      "maps_uri": "https://maps.google.com/?cid=14955197961338935238&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 168
+    },
+    {
+      "gym_name": "Urban Base Camp 新橋",
+      "place_id": "ChIJS3lNfaaLGGARg8kZY8eTxFo",
+      "matched_name": "Urban Base Camp 新橋",
+      "maps_uri": "https://maps.google.com/?cid=6540515043419212163&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 169
+    },
+    {
+      "gym_name": "VILLARS climbing",
+      "place_id": "ChIJuSYyr2iKGGART0HPtxrAk30",
+      "matched_name": "VILLARS climbing 品川",
+      "maps_uri": "https://maps.google.com/?cid=9048787297302954319&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 170
+    },
+    {
+      "gym_name": "YJ Rock Climbing GYM",
+      "place_id": "ChIJk_5usiiPGGARK1jUdPfC0tw",
+      "matched_name": "クライミングジム ヒュッテ",
+      "maps_uri": "https://maps.google.com/?cid=15911994801526167595&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 171
+    },
+    {
+      "gym_name": "hangout",
+      "place_id": "ChIJ8a0CmEvwGGARqLA__19EiBU",
+      "matched_name": "ボルダリングジム ハングアウト 調布",
+      "maps_uri": "https://maps.google.com/?cid=1551565250724081832&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 173
+    },
+    {
+      "gym_name": "クライミングジム NICO",
+      "place_id": "ChIJLz5xBo6PGGARqmPFLtq9Qu4",
+      "matched_name": "Rockyボルダリングジム 両国店",
+      "maps_uri": "https://maps.google.com/?cid=17168493474274960298&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 182
+    },
+    {
+      "gym_name": "クライミングジム RockBeans",
+      "place_id": "ChIJyfDEN9YdGWARBRLCpuOBHdI",
+      "matched_name": "ROCKBEANS",
+      "maps_uri": "https://maps.google.com/?cid=15140400337044771333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 183
+    },
+    {
+      "gym_name": "クライミングジム ウエストロック 府中店",
+      "place_id": "ChIJP8UlMpLkGGAR9kZgfxiG2f8",
+      "matched_name": "クライミングジム WESTROCK 府中店",
+      "maps_uri": "https://maps.google.com/?cid=18435913989392189174&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 186
+    },
+    {
+      "gym_name": "クライミングジム ウエストロック 調布店",
+      "place_id": "ChIJA0dKUAHwGGAR-a1zqcJtrlU",
+      "matched_name": "クライミングジム WESTROCK 調布店",
+      "maps_uri": "https://maps.google.com/?cid=6173992822005542393&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 187
+    },
+    {
+      "gym_name": "クライミングジム クリンプ",
+      "place_id": "ChIJ59oC2VZgGGARMZCe7VfVZ9g",
+      "matched_name": "Climbing Gym Krimp 蒲田",
+      "maps_uri": "https://maps.google.com/?cid=15593666808419094577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 189
+    },
+    {
+      "gym_name": "クライミングジムgugu！",
+      "place_id": "ChIJU_bUWlmNGGAR8YYOPJ63rL4",
+      "matched_name": "東京国立のボルダリングジムークライミングジム gugu！",
+      "maps_uri": "https://maps.google.com/?cid=13739558453440841457&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 194
+    },
+    {
+      "gym_name": "クライミングジム・MABOO",
+      "place_id": "ChIJz8FOXQ_gGGARdDPWUWbOR5Q",
+      "matched_name": "マーブー",
+      "maps_uri": "https://maps.google.com/?cid=10684735579814769524&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 196
+    },
+    {
+      "gym_name": "クライミングジム・ランナウト",
+      "place_id": "ChIJY0WBBRjkGGARcTnvmzhonAM",
+      "matched_name": "ランナウト",
+      "maps_uri": "https://maps.google.com/?cid=260197470824249713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 198
+    },
+    {
+      "gym_name": "クライミングフロント カランバ",
+      "place_id": "ChIJlWlLCOEgGWARhiHIHq8DjsM",
+      "matched_name": "カランバ",
+      "maps_uri": "https://maps.google.com/?cid=14091204334759453062&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 201
+    },
+    {
+      "gym_name": "フィッシュ＆バード",
+      "place_id": "ChIJYUm8bvyIGGARuXPzLaXgzKE",
+      "matched_name": "フィッシュ＆バード",
+      "maps_uri": "https://maps.google.com/?cid=11658940535400526777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 208
+    },
+    {
+      "gym_name": "ヘッドロック クライミングジム",
+      "place_id": "ChIJq6o2MTuJGGARjn0HuoL2rZ8",
+      "matched_name": "HEADROCK CLIMBING GYM",
+      "maps_uri": "https://maps.google.com/?cid=11506123664328719758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 211
+    },
+    {
+      "gym_name": "ボルダリングジム クレスト［立川］",
+      "place_id": "ChIJ46KClGPhGGAR-hzngaf9YkI",
+      "matched_name": "ボルダリングジム・クレスト",
+      "maps_uri": "https://maps.google.com/?cid=4783664650101660922&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 218
+    },
+    {
+      "gym_name": "ボルダリングジム 空の向こうへ四足歩行 ※通称「そらよん」",
+      "place_id": "ChIJb2LX2ASLGGARx7YPprI4m9k",
+      "matched_name": "空の向こうへ四足歩行",
+      "maps_uri": "https://maps.google.com/?cid=15680188867561895623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 223
+    },
+    {
+      "gym_name": "BOULDERING GYM CROAK（クローク）",
+      "place_id": "ChIJqWPG6-ylGWARDiAowvSiXsI",
+      "matched_name": "ボルダリングジム クローク",
+      "maps_uri": "https://maps.google.com/?cid=14005811063281950734&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 237
+    },
+    {
+      "gym_name": "D.Bouldering Tsunashima（ディーボルダリング綱島）",
+      "place_id": "ChIJ9QYp8ANfGGARNqagZ8mPKPg",
+      "matched_name": "Dボルダリング綱島",
+      "maps_uri": "https://maps.google.com/?cid=17881700415664334390&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 240
+    },
+    {
+      "gym_name": "GRIMROCK クライミングジム",
+      "place_id": "ChIJ0YcKo8b3GGAR3Ph_o7XZ-Z8",
+      "matched_name": "グリムロック・クライミングジム",
+      "maps_uri": "https://maps.google.com/?cid=11527484095386876124&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 246
+    },
+    {
+      "gym_name": "Junktion Climbing (ジャンクションクライミング)",
+      "place_id": "ChIJBcMi3TpcGGARwQRhTe3jfhc",
+      "matched_name": "Junktion Climbing ジャンクション クライミング",
+      "maps_uri": "https://maps.google.com/?cid=1693041118282843329&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 248
+    },
+    {
+      "gym_name": "KaChill カチル",
+      "place_id": "ChIJzTD5JLpTGGART8FmQ2-dKKY",
+      "matched_name": "KaChill カチル",
+      "maps_uri": "https://maps.google.com/?cid=11972992710562201935&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 250
+    },
+    {
+      "gym_name": "クライミング ウィステリア",
+      "place_id": "ChIJyWkvpYilGWARvOM5E4JkZ7c",
+      "matched_name": "クライミング ウィステリア",
+      "maps_uri": "https://maps.google.com/?cid=13215642141373096892&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 254
+    },
+    {
+      "gym_name": "ビッグロック横浜 京急鶴見店",
+      "place_id": "ChIJLVWLt-tfGGAR8S-eFycwSKM",
+      "matched_name": "クライミングジム Krimp",
+      "maps_uri": "https://maps.google.com/?cid=11765706970963521521&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 270
+    },
+    {
+      "gym_name": "ボルダリングジム BolBol ボルボル",
+      "place_id": "ChIJpXlBlegdGWAR9lz1PWc3GoU",
+      "matched_name": "ボルボル",
+      "maps_uri": "https://maps.google.com/?cid=9591039272999542006&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 273
+    },
+    {
+      "gym_name": "ボルダリングジム Lamp",
+      "place_id": "ChIJQVv9D8GqGWARM7YSF5bLFWk",
+      "matched_name": "Lamp+（ランププラス愛甲石田店）",
+      "maps_uri": "https://maps.google.com/?cid=7572182193985992243&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 274
+    },
+    {
+      "gym_name": "ボルダリングジム Lamp+",
+      "place_id": "ChIJQVv9D8GqGWARM7YSF5bLFWk",
+      "matched_name": "Lamp+（ランププラス愛甲石田店）",
+      "maps_uri": "https://maps.google.com/?cid=7572182193985992243&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 275
+    },
+    {
+      "gym_name": "ボルダリングジム壁家-KABEYA-",
+      "place_id": "ChIJSwnSOu9hGGARekpAmi-85s4",
+      "matched_name": "Dボルダリング川崎",
+      "maps_uri": "https://maps.google.com/?cid=14908810529093995130&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 279
+    },
+    {
+      "gym_name": "ロッククライミングジムZEN",
+      "place_id": "ChIJkwnK0h30GGAR5UXS-_giI7c",
+      "matched_name": "DOGWOOD Climbing Gym 高津店",
+      "maps_uri": "https://maps.google.com/?cid=13196429785897780709&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 283
+    },
+    {
+      "gym_name": "BLUE CANYON",
+      "place_id": "ChIJX1UafTMrGmARyQXUY7L8gCw",
+      "matched_name": "クライミングジム ブルーキャニオン",
+      "maps_uri": "https://maps.google.com/?cid=3206840777797010889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 339
+    },
+    {
+      "gym_name": "Boulderingたきび",
+      "place_id": "ChIJkXN2CMBQGmARgqh-GyZ93W0",
+      "matched_name": "ボルダリングたきび",
+      "maps_uri": "https://maps.google.com/?cid=7916621322610714754&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 340
+    },
+    {
+      "gym_name": "CRAGクライミングジム",
+      "place_id": "ChIJ1a4GDzUeG2ARqoCJREij05o",
+      "matched_name": "CRAGクライミングジム",
+      "maps_uri": "https://maps.google.com/?cid=11156440232709685418&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 341
+    },
+    {
+      "gym_name": "Climbing JAM",
+      "place_id": "ChIJMWipqnQ2GmARUmalfjGyMhk",
+      "matched_name": "クライミングジャム",
+      "maps_uri": "https://maps.google.com/?cid=1815709525431641682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 342
+    },
+    {
+      "gym_name": "Climbing JAM 2",
+      "place_id": "ChIJa2F7XqfgGmARslIARyhUO1U",
+      "matched_name": "クライミングジャム2 浜松店",
+      "maps_uri": "https://maps.google.com/?cid=6141595048816431794&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 343
+    },
+    {
+      "gym_name": "Climbing JAM S YAIZU",
+      "place_id": "ChIJixphvGBPGmARbmw-HGf2-9Y",
+      "matched_name": "クライミングジャム S 焼津店",
+      "maps_uri": "https://maps.google.com/?cid=15491246265986870382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 344
+    },
+    {
+      "gym_name": "QRiMo",
+      "place_id": "ChIJLYcfIpJgGmARPAAG8Zbg4T0",
+      "matched_name": "ボルダリングワールド QRiMo",
+      "maps_uri": "https://maps.google.com/?cid=4459092044966920252&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 345
+    },
+    {
+      "gym_name": "SWENクライミングウォール",
+      "place_id": "ChIJCVp3aXOQGWARsz3kCO2f44s",
+      "matched_name": "SWEN 三島店",
+      "maps_uri": "https://maps.google.com/?cid=10080076231390543283&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 346
+    },
+    {
+      "gym_name": "クライミングストリートB★SPOT",
+      "place_id": "ChIJwcuG4GXfGmAR6UDaLMqhSew",
+      "matched_name": "B★SPOT",
+      "maps_uri": "https://maps.google.com/?cid=17026317755958837481&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 347
+    },
+    {
+      "gym_name": "サニーロック富士",
+      "place_id": "ChIJM2DJtpQqGmAROWdkrD9DSrQ",
+      "matched_name": "サニーロック 富士",
+      "maps_uri": "https://maps.google.com/?cid=12991270015857878841&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 348
+    },
+    {
+      "gym_name": "サニーロック沼津",
+      "place_id": "ChIJlXOHJTaFGWAR5QLzUyPnCDM",
+      "matched_name": "クライミングジム サニーロック 沼津",
+      "maps_uri": "https://maps.google.com/?cid=3677443234666316517&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 349
+    },
+    {
+      "gym_name": "スクエア クライミングセンター",
+      "place_id": "ChIJwZIGPCTeGmARn7aXSxZxPXs",
+      "matched_name": "スクエアクライミングセンター",
+      "maps_uri": "https://maps.google.com/?cid=8880378380815939231&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 350
+    },
+    {
+      "gym_name": "プラネット クライミングジム 袋井店",
+      "place_id": "ChIJryS18sfkGmARw_x5Zy67LDo",
+      "matched_name": "プラネットクライミングジム袋井店",
+      "maps_uri": "https://maps.google.com/?cid=4191931161154026691&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 351
+    },
+    {
+      "gym_name": "プラネット クライミングジム 静岡店",
+      "place_id": "ChIJm6eGl7RJGmARZ9PnKrwbHBQ",
+      "matched_name": "プラネットクライミングジム静岡店",
+      "maps_uri": "https://maps.google.com/?cid=1449063675094094695&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 352
+    },
+    {
+      "gym_name": "ボルダリングジム VraiCiel",
+      "place_id": "ChIJ22xneybcGmARcG-ZEc0a1AU",
+      "matched_name": "ボルダリングジム・ブライシエル",
+      "maps_uri": "https://maps.google.com/?cid=419990133318184816&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "gym_index": 353
+    }
+  ],
+  "not_found": [
+    {
+      "gym_name": "2172 bouldering park",
+      "address": "〒197-0011 東京都福生市福生2172"
+    }
+  ],
+  "rejected": [
+    {
+      "gym_name": "クライミングウォール やみぞ",
+      "matched_name": "大子温泉やみぞ",
+      "types": [
+        "japanese_inn",
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "reason": "non-climbing types"
+    },
+    {
+      "gym_name": "Community Park YASHIO",
+      "matched_name": "フレスポ八潮",
+      "types": [
+        "shopping_mall",
+        "point_of_interest",
+        "establishment"
+      ],
+      "reason": "non-climbing types"
+    },
+    {
+      "gym_name": "THE UNION PARK / ザ ユニオン パーク",
+      "matched_name": "ユニオンパーク",
+      "types": [
+        "amusement_center",
+        "video_arcade",
+        "brewpub",
+        "skateboard_park",
+        "sports_complex",
+        "pub",
+        "cafe",
+        "sports_activity_location",
+        "bar",
+        "sporting_goods_store",
+        "store",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ],
+      "reason": "non-climbing types"
+    },
+    {
+      "gym_name": "MORIPARK Sports Wall&Studio",
+      "matched_name": "モリパークスポーツ ウォール＆スタジオ",
+      "types": [
+        "yoga_studio",
+        "fitness_center",
+        "gym",
+        "sports_complex",
+        "cafe",
+        "spa",
+        "furniture_store",
+        "home_improvement_store",
+        "sporting_goods_store",
+        "sports_school",
+        "sports_activity_location",
+        "health",
+        "home_goods_store",
+        "store",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "reason": "non-climbing types"
+    }
+  ],
+  "summary": {
+    "total_searched": 116,
+    "found": 111,
+    "not_found": 1,
+    "rejected": 4
+  }
+}
